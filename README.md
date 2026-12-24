@@ -7,11 +7,8 @@ Hi there, I'm Yonas Habtamu 👋
 
 
 I am a Data Science student with a strong interest in Cybersecurity, focused on using data-driven techniques to solve real-world security and analytics problems. I enjoy working with data, building machine 
-
 learning models, and understanding how systems can be secured against modern cyber threats.
-
-
-Recognized as a 59 CAM (Playmaker) on Gitwork with a strong Technical Range (73 DRI), I bring adaptability across multiple technologies—bridging data analytics, machine learning, and security testing.
+Recognized as a 59 CAM (Playmaker) on Gitwork with a strong Technical Range (73 DRI), I bring adaptability across multiple technologies bridging data analytics, machine learning, and security testing.
 
 
 •Data Science student
